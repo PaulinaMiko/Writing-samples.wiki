@@ -12,4 +12,11 @@ Here is my text.
 
 ### Heading 3
 
+![github](https://user-images.githubusercontent.com/126161036/220896777-669e8efb-3f61-4a95-b854-c3482474b324.jpg)
+
+
+
+
 Welcome to the Writing-samples wiki!
+
+[pmikolajek1@wp.pl](mailto:pmikolajek1@wp.pl)
